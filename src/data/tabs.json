@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Home",
+    "label": "Home",
+    "component": "HomeScreen",
+    "icon": "home"
+  },
+  {
+    "name": "Profile",
+    "label": "Profile",
+    "component": "ProfileScreen",
+    "icon":"person"
+  },
+  {
+    "name": "Settings",
+    "label": "Settings",
+    "component": "SettingsScreen"
+  },
+  {
+    "name": "Feed",
+    "label": "Feed",
+    "component": "FeedScreen"
+  }
+]
